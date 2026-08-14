@@ -63,6 +63,17 @@ I'm a Bachelor of Information Technology (BIT) student from Itahari, Nepal, with
 
 ## Featured Project
 
+**CastAll: Instant Browser-Based Wireless Presentation System**
+
+A modern browser-based wireless presentation system designed to make screen sharing simple and accessible without cables, software installation, or account setup. The project combines real-time communication with modern web technologies while helping me strengthen my full-stack development, WebRTC, and problem-solving skills.
+
+Repo (Source Code): [github.com/DipeshR23/castall](https://github.com/DipeshR23/castall)
+
+Live Demo: https://castall.onrender.com
+
+**Built with:** React • TypeScript • Vite • Tailwind CSS • Node.js • Express • Socket.IO • WebRTC • Render
+___
+
 **BaghChal: Nepal's Traditional Strategy Game**
 
 A modern implementation of Nepal's traditional strategy game. The project combines cultural heritage with modern web technologies while helping me strengthen my frontend development and problem-solving skills.
